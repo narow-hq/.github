@@ -13,6 +13,8 @@
 
 ## プロダクト
 
+narow HQ が GitHub に公開するものには、[ブランドキット](https://github.com/narow-hq/brand)（組織ロゴ・アイコン・使い方）の標識を付けます。
+
 <table>
 <tr>
 <td width="140" align="center" valign="top">
