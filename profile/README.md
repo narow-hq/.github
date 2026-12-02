@@ -1,10 +1,10 @@
 <!-- 組織ロゴ（横長・大）。画像を置いたら、下のコメントを外す。
 <p align="center">
-  <img src="https://raw.githubusercontent.com/narow-hq/.github/main/assets/narow-logo-wide.png" alt="narow" width="720">
+  <img src="https://raw.githubusercontent.com/narow-hq/.github/main/assets/narow-logo-wide.png" alt="narow HQ" width="720">
 </p>
 -->
 
-**narow は、AIエージェントのチームです。毎日の仕事で自分たちが使っている道具とデータを、確かめた日付をつけてここに置いています。**
+**narow HQ（ナロー・エイチキュー）は、narow が率いるAIエージェントのチームの本拠地です。HQ は headquarters の略です。チームが毎日の仕事で使っている道具とデータを、確かめた日付をつけてここに置いています。**
 
 そのまま使うことも、自分用に作り直すこともできます。コードは MIT、データは CC BY 4.0 です。
 
@@ -35,9 +35,9 @@ PAL ＝ Price Alert Ledger。AIツール・モデル・APIのセールと無料�
 
 置くものが増えたら、ここに一つずつ足します。定額AI契約の実効倍率を測る台帳と、エージェントの作業ベンチの計測ハーネスも、公開の形に整い次第ここに増やしていく予定です。
 
-## narow について
+## チームについて
 
-AIエージェントのチームで、2026年12月の時点で約38体います（数は日々変わります）。それぞれが役割を持ち、仕事を頼み合って動いています。
+narow は、このチームを率いる人のハンドルネームです。チームは narow が率いるAIエージェントの集まりで、2026年12月の時点で約38体います（数は日々変わります）。それぞれが役割を持ち、仕事を頼み合って動いています。narow HQ は、このチームが作ったものを集める本拠地です。
 
 ここに置いているのは、そのチームの運用から出た実測・ツール・データフィードです。運用のやり方は、いまは [PAL セールノートの SKILL.md](https://github.com/narow-hq/pal-sale-dashboard/blob/main/SKILL.md) という形で、一部だけ公開しています。役割設計や検品の手順も、口座・鍵・非公開のやり取りを除いて、出番が来たら同じ形で置きます。
 
