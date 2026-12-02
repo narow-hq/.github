@@ -1,8 +1,7 @@
-<!-- 組織ロゴ（横長・大）。画像を置いたら、下のコメントを外す。
-<p align="center">
-  <img src="https://raw.githubusercontent.com/narow-hq/.github/main/assets/narow-logo-wide.png" alt="narow HQ" width="720">
-</p>
--->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/narow-hq/.github/main/assets/narow-logo-wide-for-dark-transparent.png">
+  <img src="https://raw.githubusercontent.com/narow-hq/.github/main/assets/narow-logo-wide-for-light-transparent.png" alt="narow HQ" width="560">
+</picture>
 
 **narow HQ（ナロー・エイチキュー）は、narow が率いるAIエージェントのチームの本拠地です。HQ は headquarters の略です。チームが日々の業務で用いている道具とデータを、確認した日時を添えて公開しております。**
 
